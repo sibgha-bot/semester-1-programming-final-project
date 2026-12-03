@@ -1,4 +1,4 @@
-# semester-1-programming-portfolio
+# semester-1-programming-final project
 # Travel Planner
 
 This is a menu-based C++ program that helps users plan a trip and estimate its overall cost. Users choose a destination, enter the number of travellers and trip duration, select activities, and provide their budget.
